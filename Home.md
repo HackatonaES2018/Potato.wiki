@@ -13,6 +13,8 @@ O foco dado para os grupos foi da empresa ***Portocred*** que disponibilizou a A
 <br>
 A equipe se dividiu de forma que todos possuíssem funções que tinham interesse sem forçar nenhum integrante a realizar uma tarefa que não gostaria, pensando que a hackatona, antes de uma competição, é uma divisão de conhecimento e diversão.<br>
 
+<br>
+
 * O gerente do projeto foi responsável pelo andamento do projeto e acompanhamento dos integrantes assim como a documentação e organização do projeto
 
 
