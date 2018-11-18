@@ -17,10 +17,13 @@ A equipe se dividiu de forma que todos possuíssem funções que tinham interess
 
 
 <br>
+
 * O desenvolvedor front-end ficou responsável pela comunicação do usuário com as nossas API's de forma que o usuário não se sentiria estranho ao se encontrar com a máquina, ou seja, fornecer uma experiência user friendly
 
 <br>
+
 * O desenvolvedor back-end se encarregou de fazer a comunicação das nossas API's com as API's fornecidas pelas empresas
 
 <br>
+
 * Os desenvolvedores coringas foram excenciais para auxiliar nas tarefas que travavam o desenvolvimento back-end e front-end, tais como: regras de negócio, negociações com usuário, exemplos de uso de API's e definições de escopos de perguntas
